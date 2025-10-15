@@ -98,6 +98,8 @@
     dolphin
     firefox
     brave
+    neofetch
+    vlc
 
     # --- Kebutuhan Ekosistem Hyprland ---
     kitty          # Terminal Emulator
